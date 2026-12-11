@@ -1,76 +1,52 @@
-# 👋 Hi, I’m Mohamed Mahmoud Tahoon  
-### Junior Data Scientist | AI & Machine Learning Enthusiast  
+# Mohamed Mahmoud Tahoon
 
-📍 Cairo, Egypt | 📞 +20 1019214885 | ✉️ mohamedtahoon346@gmail.com | [LinkedIn](https://www.linkedin.com/in/mohamed-tahoon)
+**Junior Data Analyst & Data Scientist** | Cairo, Egypt
 
----
+AI graduate from Delta University for Science and Technology, focused on transforming data into actionable insights and building reliable predictive systems.
 
-## 🎯 About Me
+- Data analysis: Python, SQL, Excel, and Power BI
+- Machine learning: Scikit-learn, TensorFlow, PyTorch, and model evaluation
+- Data processing: Pandas, NumPy, EDA, data cleaning, and feature engineering
+- Statistics: hypothesis testing, correlation, t-tests, and ANOVA
+- MLOps: MLflow, Flask, Docker, AWS, and Git
 
-AI & Data Scientist with 2–3 years of experience in **data analysis, statistical modeling, and machine learning**, delivering actionable insights from complex datasets. Experienced in **EDA, feature engineering, predictive modeling**, and deploying ML models using Python and MLOps concepts. Passionate about **Generative AI, NLP, and building AI-powered solutions**.  
+## Featured Projects
 
----
+### [RetailInsightHub](https://github.com/MOHAMED-TAH00N/RetailInsightHub-Online-Retail-Dashboard-Recommendation-System)
+Interactive retail analytics dashboard for sales trends, customer segmentation, recommendations, and market basket analysis.
 
-## 🛠 Skills & Expertise
+**Python | Pandas | Streamlit | SQL**
 
-### Programming & Languages
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat&logo=scala&logoColor=white)
+### [Fraud Detection in Financial Transactions](https://github.com/MOHAMED-TAH00N/Fraud-Detection-in-Financial-Transactions)
+Compared six machine learning and deep learning models on 6.36M+ mobile-money transactions. Random Forest achieved 97.2% test accuracy and LSTM achieved 96.8%.
 
-### Data Processing & Analytics
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-FF6F00?style=flat&logo=apache-spark&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-007ACC?style=flat&logo=dataiku&logoColor=white)
+**Python | Scikit-learn | TensorFlow/PyTorch | MLflow | SMOTE**
 
-### Machine Learning & AI
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+### [Deep Learning Projects](https://github.com/MOHAMED-TAH00N/Deep-Learning-Tasks)
+Collection of hands-on deep learning work covering neural networks, CNNs, RNNs, computer vision, NLP, and image classification.
 
-### Deep Learning Architectures
-![CNN](https://img.shields.io/badge/CNN-007ACC?style=flat)
-![RNN](https://img.shields.io/badge/RNN-FF6F00?style=flat)
-![Transformers](https://img.shields.io/badge/Transformers-5A31F4?style=flat)
-![ANN](https://img.shields.io/badge/ANN-1E90FF?style=flat)
+**Python | TensorFlow | PyTorch | Keras**
 
-### Data Visualization & MLOps
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F7F?style=flat)
-![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=flat&logo=microsoft-powerbi&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-1F77B4?style=flat)
+## Education
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLServer](https://img.shields.io/badge/SQLServer-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
+**B.Sc. Artificial Intelligence** - Delta University for Science and Technology (2022-2026)  
+GPA: 3.692/4.0
 
----
+## Training
 
-## 🎓 Education
+- AI and Data Science - Digital Egypt Pioneers Initiative (DEPI), MCIT
+- Machine Learning - National Telecommunication Institute (NTI) - 120 hours, 95% final assessment
+- Business Track - Digiterra/Eraasoft
 
-**B.Sc. in Artificial Intelligence** – Delta University, Egypt (2022–2026)  
-GPA: 3.65 / 4  
+## Certifications
 
-Focus on **Computer Science, AI, Machine Learning, Algorithm Design**, and full-cycle software development.
+- Data Analyst in Python - DataCamp
+- Supervised Machine Learning: Regression and Classification - DeepLearning.AI & Stanford University
 
----
+## Connect
 
-## 📜 Certifications
+- LinkedIn: [Mohamed Tahoon](https://www.linkedin.com/in/mohamed-tahoon)
+- Email: mohammedtahoon346@gmail.com
+- GitHub: [MOHAMED-TAH00N](https://github.com/MOHAMED-TAH00N)
 
-- **Data Analyst in Python** – DataCamp | 2025  
-- **Machine Learning** – National Telecommunication Institute (NTI) | 2025  
-- **Supervised Machine Learning: Regression & Classification** – DeepLearning.AI & Stanford | 2024  
-- **Transact SQL Queries using SQL Server** – Mahara-Tech (ITI Platform) | 2025  
-- **AI & Data Science (Microsoft ML Engineer)** – Digital Egyptian Pioneers (DEPI) | 2024  
-
----
-
-## 🔗 Connect With Me
-
-[![Telegram](https://img.shields.io/badge/Telegram-SP-XD-blue?style=flat&logo=telegram)](https://t.me/spxd007)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed_Tahoon-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-tahoon)
+Open to Junior Data Analyst and Data Scientist opportunities.
