@@ -1,52 +1,50 @@
 # Mohamed Mahmoud Tahoon
 
-**Junior Data Analyst & Data Scientist** | Cairo, Egypt
+**Artificial Intelligence graduate | Aspiring Data Scientist and Machine Learning practitioner**  
+Cairo, Egypt
 
-AI graduate from Delta University for Science and Technology, focused on transforming data into actionable insights and building reliable predictive systems.
+I am an AI graduate from Delta University for Science and Technology interested in using data, statistical reasoning, and machine learning to solve practical problems. My public work includes data analysis dashboards and machine-learning and deep-learning notebooks. I am building toward entry-level Data Scientist and Machine Learning roles.
 
-- Data analysis: Python, SQL, Excel, and Power BI
-- Machine learning: Scikit-learn, TensorFlow, PyTorch, and model evaluation
-- Data processing: Pandas, NumPy, EDA, data cleaning, and feature engineering
-- Statistics: hypothesis testing, correlation, t-tests, and ANOVA
-- MLOps: MLflow, Flask, Docker, AWS, and Git
+## About Me
+
+- Artificial Intelligence graduate with a focus on Data Science, Machine Learning, and Statistical Analysis
+- Interested in clear, reproducible workflows that connect data preparation, modeling, and evaluation
+- Explore my projects below, or browse all [public repositories](https://github.com/MOHAMED-TAH00N?tab=repositories)
+
+## Technical Skills
+
+- **Programming and data:** Python, SQL, Pandas, NumPy
+- **Machine learning and deep learning:** Scikit-learn, TensorFlow, PyTorch
+- **Data visualization:** Matplotlib, Seaborn
+
+## Areas of Interest
+
+Data Science · Machine Learning · Statistical Analysis
 
 ## Featured Projects
 
-### [RetailInsightHub](https://github.com/MOHAMED-TAH00N/RetailInsightHub-Online-Retail-Dashboard-Recommendation-System)
-Interactive retail analytics dashboard for sales trends, customer segmentation, recommendations, and market basket analysis.
+- [RetailInsightHub — Online Retail Dashboard](https://github.com/MOHAMED-TAH00N/RetailInsightHub-Online-Retail-Dashboard-Recommendation-System) — Streamlit dashboard for exploratory retail analysis, RFM customer segmentation, product recommendations, and market-basket analysis. **Python · Pandas · Scikit-learn · Streamlit · Matplotlib · Seaborn**
+- [Fraud Detection in Financial Transactions](https://github.com/MOHAMED-TAH00N/Fraud-Detection-in-Financial-Transactions) — Notebook-based experiments on a synthetic financial transaction dataset, including preprocessing, model training, and classification reports. **Python · Pandas · NumPy · Scikit-learn · imbalanced-learn**
+- [Human Activity Recognition with CNN-LSTM](https://github.com/MOHAMED-TAH00N/HAR-CNN-LSTM) — Video action-recognition workflow using frame-level features and sequence modeling with the UCF50 dataset. **TensorFlow/Keras · OpenCV · Python**
+- [Fruit and Vegetable Image Classification](https://github.com/MOHAMED-TAH00N/Fruit-and-Vegetable-Image-Classification-EfficientNetV2B0) — Transfer-learning notebook built around EfficientNetV2B0, with evaluation on the dataset split used in the notebook. **TensorFlow/Keras · Python**
+- [Intel Image Classification](https://github.com/MOHAMED-TAH00N/Image-Classification) — CNN workflow for classifying six scene categories, including data preparation, augmentation, and test-set evaluation. **TensorFlow/Keras · Python**
 
-**Python | Pandas | Streamlit | SQL**
+## Education and Professional Development
 
-### [Fraud Detection in Financial Transactions](https://github.com/MOHAMED-TAH00N/Fraud-Detection-in-Financial-Transactions)
-Compared six machine learning and deep learning models on 6.36M+ mobile-money transactions. Random Forest achieved 97.2% test accuracy and LSTM achieved 96.8%.
-
-**Python | Scikit-learn | TensorFlow/PyTorch | MLflow | SMOTE**
-
-### [Deep Learning Projects](https://github.com/MOHAMED-TAH00N/Deep-Learning-Tasks)
-Collection of hands-on deep learning work covering neural networks, CNNs, RNNs, computer vision, NLP, and image classification.
-
-**Python | TensorFlow | PyTorch | Keras**
-
-## Education
-
-**B.Sc. Artificial Intelligence** - Delta University for Science and Technology (2022-2026)  
-GPA: 3.692/4.0
-
-## Training
-
-- AI and Data Science - Digital Egypt Pioneers Initiative (DEPI), MCIT
-- Machine Learning - National Telecommunication Institute (NTI) - 120 hours, 95% final assessment
-- Business Track - Digiterra/Eraasoft
+- **B.Sc. Artificial Intelligence**, Delta University for Science and Technology (2022–2026) — GPA: 3.692/4.0
+- **AI and Data Science**, Digital Egypt Pioneers Initiative (DEPI), MCIT
+- **Machine Learning**, National Telecommunication Institute (NTI) — 120 hours; 95% final assessment
+- **Business Track**, Digiterra/Eraasoft
 
 ## Certifications
 
-- Data Analyst in Python - DataCamp
-- Supervised Machine Learning: Regression and Classification - DeepLearning.AI & Stanford University
+- Data Analyst in Python — DataCamp
+- Supervised Machine Learning: Regression and Classification — DeepLearning.AI and Stanford University
 
-## Connect
+## Connect With Me
 
-- LinkedIn: [Mohamed Tahoon](https://www.linkedin.com/in/mohamed-tahoon)
-- Email: mohammedtahoon346@gmail.com
-- GitHub: [MOHAMED-TAH00N](https://github.com/MOHAMED-TAH00N)
+- [LinkedIn](https://www.linkedin.com/in/mohamed-tahoon)
+- [Email](mailto:mohammedtahoon346@gmail.com)
+- [GitHub](https://github.com/MOHAMED-TAH00N)
 
-Open to Junior Data Analyst and Data Scientist opportunities.
+Open to entry-level Data Scientist and Machine Learning opportunities.
