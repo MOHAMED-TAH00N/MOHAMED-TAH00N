@@ -151,7 +151,7 @@ An interactive Streamlit application for exploring online retail transactions, c
 
 </div>
 
-<img src="assets/Divider.svg" width="100%" alt="">
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## GitHub Statistics
 
@@ -164,7 +164,7 @@ An interactive Streamlit application for exploring online retail transactions, c
 
 </div>
 
-<img src="assets/Divider.svg" width="100%" alt="">
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Education & Training
 
@@ -180,7 +180,7 @@ An interactive Streamlit application for exploring online retail transactions, c
 - **Data Analyst in Python**, DataCamp (Oct 2025)
 - **Supervised Machine Learning: Regression and Classification**, DeepLearning.AI & Stanford University (Dec 2024)
 
-<img src="assets/Divider.svg" width="100%" alt="">
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Let's Connect
 
