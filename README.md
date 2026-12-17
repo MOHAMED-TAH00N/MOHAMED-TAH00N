@@ -127,8 +127,6 @@ A five-member team project focused on financial transaction fraud classification
 
 An interactive Streamlit application for exploring online retail transactions, customer behavior, and product relationships.
 
-<img src="assets/divider.svg" width="100%" alt="">
-
 **Key Features**
 
 - Sales and business KPI exploration.
