@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:051B2E,50:0A2942,100:00A8E8&text=Mohamed%20Mahmoud%20Tahoon&fontColor=FFFFFF&fontSize=40&fontAlignY=38&desc=Data%20Scientist%20%26%20Analyst%20%7C%20Machine%20Learning&descColor=00D1C1&descAlignY=58&descSize=18" alt="Mohamed Mahmoud Tahoon - Data Scientist &amp; Analyst | Machine Learning" width="100%">
-
-<a href="https://github.com/MOHAMED-TAH00N">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=00A8E8&center=true&vCenter=true&width=640&lines=Turning+raw+data+into+meaningful+insights;Building+practical+data+and+ML+projects;Data+Scientist+%26+Analyst+%7C+Machine+Learning" alt="Typing animation: Turning raw data into meaningful insights">
-</a>
+<img src="assets/banner.svg" alt="Mohamed Mahmoud Tahoon - Data Scientist and Analyst | Machine Learning" width="100%">
 
 <br><br>
 
@@ -17,7 +13,7 @@
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## About Me
 
@@ -27,7 +23,7 @@ My foundation is in **Python, Statistics, Data Analysis, and Machine Learning**,
 
 I keep learning by building practical projects and documenting them properly.
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## Technical Skills
 
@@ -83,7 +79,7 @@ I keep learning by building practical projects and documenting them properly.
   </tr>
 </table>
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## Featured Projects
 
@@ -173,7 +169,7 @@ An interactive **Streamlit** application for exploring online retail transaction
 
 <a href="https://github.com/MOHAMED-TAH00N?tab=repositories">Browse all repositories</a>
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## GitHub Statistics
 
@@ -188,7 +184,7 @@ An interactive **Streamlit** application for exploring online retail transaction
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## Training & Education
 
@@ -204,7 +200,7 @@ An interactive **Streamlit** application for exploring online retail transaction
 - **Data Analyst in Python**, DataCamp (Oct 2025)
 - **Supervised Machine Learning: Regression and Classification**, DeepLearning.AI & Stanford University (Dec 2024)
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
 ## Contact
 
