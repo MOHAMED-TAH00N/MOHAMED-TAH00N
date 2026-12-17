@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/Banner.svg" width="100%" alt="Mohamed Mahmoud Tahoon - Data Scientist and Analyst | Machine Learning">
+<img src="assets/banner.svg" width="100%" alt="Mohamed Mahmoud Tahoon - Data Scientist and Analyst | Machine Learning">
 
 <br>
 
@@ -21,7 +21,7 @@
 
 </div>
 
-<img src="assets/Divider.svg" width="100%" alt="">
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## About Me
 
@@ -33,7 +33,7 @@ I enjoy working through the complete data workflow: cleaning and exploring raw d
 
 I keep developing my skills by building practical projects, experimenting with different techniques, and documenting my work.
 
-<img src="assets/Divider.svg" width="100%" alt="">
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Technical Skills
 
@@ -75,7 +75,7 @@ I keep developing my skills by building practical projects, experimenting with d
 
 </div>
 
-<img src="assets/Divider.svg" width="100%" alt="">
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Featured Projects
 
